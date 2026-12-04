@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Subdomain Takeover — JEET Cybersec</title>
+<style>
+  body { font-family: monospace; background: #fff; color: #111; padding: 40px; line-height: 1.7; }
+  pre { white-space: pre-wrap; word-break: break-word; font-size: 15px; }
+  .name { font-weight: bold; }
+</style>
+</head>
+<body>
+<pre>
+========================================
+ SUBDOMAIN TAKEOVER - PROOF OF CONCEPT
+========================================
+Host     : <span id="host">subdomain.example.com</span>
+Date     : <span id="date">—</span>
+By       : <span class="name">jeetcybersec</span>
+Status   : CONFIRMED
+========================================
+This subdomain was claimed to demonstrate
+a takeover vulnerability. No malicious
+content. Responsible disclosure only.
+========================================
+</pre>
+<script>
+  document.getElementById('host').textContent = window.location.hostname || 'subdomain.example.com';
+  document.getElementById('date').textContent = new Date().toISOString();
+</script>
+</body>
+</html>
